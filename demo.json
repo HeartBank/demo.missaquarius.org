@@ -1,0 +1,79 @@
+{
+ "$comment": "What makes this demo site itself. The template is kit/ (a copy of brand.333.eco/demo/).",
+ "host": "demo.missaquarius.org",
+ "name": "missaquarius.org",
+ "body": "missaquarius",
+ "accent": [
+  "#7a1d1d",
+  "#e8a8a8"
+ ],
+ "motion": "waits",
+ "canvases": [
+  {}
+ ],
+ "hero": {
+  "pins": [
+   "Phone.html",
+   "PhoneDark.html",
+   "PhoneKm.html",
+   "Phone.html",
+   "PhoneDark.html"
+  ],
+  "h1": {
+   "en": "The missaquarius.org page, kept still.",
+   "km": "ទំព័រ missaquarius.org រក្សាទុកឱ្យនៅដដែល"
+  },
+  "lede": {
+   "en": "Pictures of the page as it was on December 25, 2026, in English and Khmer. The live page is the one to trust.",
+   "km": "រូបភាពនៃទំព័រ ដូចនៅថ្ងៃទី 25 ខែធ្នូ ឆ្នាំ 2026 ជាភាសាអង់គ្លេស និងភាសាខ្មែរ។ សូមជឿលើទំព័រពិតដែលកំពុងដំណើរការ។"
+  }
+ },
+ "og": {
+  "title": "missaquarius.org: kept still",
+  "description": "The missaquarius.org page as it was on December 25, 2026, in English and Khmer, on a phone and on a computer.",
+  "alt": "A woman draws a phone screen at a table. Pictures of the missaquarius.org page hang from a line on the wall above her."
+ },
+ "groups": [
+  {
+   "id": "page",
+   "pages": [
+    "front"
+   ],
+   "name": {
+    "en": "The front page",
+    "km": "ទំព័រមុខ"
+   },
+   "say": {
+    "en": "What Miss Aquarius is, how the work is set up, and what is not finished yet. On a phone and on a computer, by day and by night.",
+    "km": "Miss Aquarius ជាអ្វី របៀបដែលការងារនេះត្រូវបានរៀបចំ និងអ្វីដែលមិនទាន់រួចរាល់។ នៅលើទូរសព្ទ និងកុំព្យូទ័រ ពេលថ្ងៃ និងពេលយប់។"
+   },
+   "covers": [
+    "Phone.html",
+    "PhoneDark.html",
+    "PhoneKm.html"
+   ],
+   "links": [
+    {
+     "href": "khmer/missaquarius.org/",
+     "name": {
+      "en": "The Khmer review of missaquarius.org",
+      "km": "ការពិនិត្យភាសាខ្មែររបស់ missaquarius.org"
+     },
+     "say": {
+      "en": "Where native readers check the live site's Khmer.",
+      "km": "កន្លែងដែលអ្នកអានជាជនជាតិខ្មែរ ពិនិត្យភាសាខ្មែររបស់គេហទំព័រពិត។"
+     }
+    }
+   ]
+  }
+ ],
+ "small": {
+  "en": "These are still pictures of a page. They charge nobody, and nothing here can be used. The Khmer is our own placeholder until a native reader approves it. Hidden from search by named crawler; shareable by link.",
+  "km": "ទាំងនេះជារូបភាពនៃទំព័រមួយ។ វាមិនគិតប្រាក់ពីនរណាទេ ហើយគ្មានអ្វីនៅទីនេះអាចប្រើបានឡើយ។ ភាសាខ្មែរនេះជាសេចក្តីព្រាងរបស់យើង រង់ចាំការពិនិត្យពីអ្នកភាសាខ្មែរ។ ទំព័រនេះមិនបង្ហាញក្នុងម៉ាស៊ីនស្វែងរកទេ តែអាចចែករំលែកតាមតំណបាន។"
+ },
+ "media": {
+  "register": "M-0100",
+  "credit": "Miss Aquarius℠"
+ },
+ "address": "missaquarius.org"
+}

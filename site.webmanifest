@@ -1,0 +1,27 @@
+{
+  "name": "missaquarius.org, kept still",
+  "short_name": "demo.missaquarius.org",
+  "description": "The missaquarius.org page as it was on December 25, 2026, in English and Khmer.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fcfbfe",
+  "theme_color": "#7a1d1d",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
